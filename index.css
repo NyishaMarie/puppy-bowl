@@ -1,0 +1,14 @@
+#app img {
+    width: 50%;
+    height: auto;
+}
+
+#app p {
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+main {
+    display: flex
+}
